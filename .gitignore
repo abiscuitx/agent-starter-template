@@ -1,0 +1,8 @@
+/_local/
+.env
+.env.*
+.env.local
+!.env.example
+.DS_Store
+*.swp
+*.tmp
